@@ -1,0 +1,295 @@
+@font-face {
+  font-family: himanshu;
+  src: url(SuisseIntl-Regular.ttf);
+}
+
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: himanshu;  
+}
+body, html{
+  height: 100%;
+  width: 100%;
+}
+.page1{
+  height: 50vh;
+  width: 100%;
+}
+.content{
+  text-align: center;
+  margin-top: 5vw;
+}
+.content1{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2vw 5vw;
+}
+.content1 .elem{
+  height: 300px;
+  width: 400px;
+  background-color: rgba(0, 0, 0, 0.041);
+}
+.content1 h2{
+  margin-top: 5vw;
+  margin-left: 2vw;
+}
+.content1 p{
+  width: 300px;
+  margin-left: 4vw;
+  margin-top: 1vw;
+}
+.page2{
+  height: 100vh;
+  width: 100%;
+}
+.content2{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2vw 5vw;
+}
+.content2 .elem{
+  height: 300px;
+  width: 400px;
+  background-color: rgba(0, 0, 0, 0.041);
+}
+.content2 h2{
+  margin-top: 5vw;
+  margin-left: 2vw;
+}
+.content2 p{
+  width: 300px;
+  margin-left: 4vw;
+  margin-top: 2vw;
+}
+
+.content3{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0vw 5vw;
+}
+.content3 .elem{
+  height: 300px;
+  width: 400px;
+  background-color: rgba(0, 0, 0, 0.041);
+}
+.content3 h2{
+  margin-top: 5vw;
+  margin-left: 2vw;
+}
+.content3 p{
+  width: 300px;
+  margin-left: 4vw;
+  margin-top: 2vw;
+}
+
+.page3{
+  height: 100vh;
+  width: 100%;
+}
+.page3 h1{
+  margin-left: 8vw;
+  font-size: 2.6vw;
+  margin-top: 8vw;
+}
+.page3 h1 span{
+  color: orange;
+  font-weight:200;
+}
+.content4{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5vw 8vw;
+}
+.content4 .elem1{
+  height: 400px;
+  width: 300px;
+  /* background-color: red; */
+}
+
+.content4 .elem2{
+  height: 400px;
+  width: 300px;
+  /* background-color: red; */
+  margin-left: 4vw;
+}
+
+.content4 .elem3{
+  height: 400px;
+  width: 400px;
+  /* background-color: red; */
+}
+
+.content4 .elem4{
+  height: 400px;
+  width: 180px;
+  /* background-color: red; */
+}
+.content4  h2{
+  font-size: 1.5vw;
+  padding: 3vw 1vw;
+    
+}
+.content4 p{
+  font-size: 1vw;
+  padding: 1vw 1vw;
+}
+.content4 img{
+  height: 60px;
+  width: 60px;
+  margin-top: 2vw;
+}
+.content4  span{
+  font-size: 1.6vw;
+  color: orange;
+  font-weight: 900;
+}
+.content4 h4 a{
+  margin-left:3vw;
+  text-decoration: none;
+  color: black;
+  font-size: 1vw;
+
+}
+
+.content4 h3 a{
+  margin-left:vw;
+  text-decoration: none;
+  color: black;
+  font-size: 1vw;
+
+}
+.content4 input{
+  height: 40px;
+  width: 200px;
+  text-align: center;
+  margin-top: 3vw;
+  border: 1px solid rgba(0, 0, 0, 0.13);
+}
+
+@media(max-width:600px){
+       
+.page1{
+  height:100%;
+  width: 100%;
+  background-color: aliceblue;
+}
+.content h1 ins{
+  width: 400px;
+  font-size: 6vw;
+}
+.content1{
+  height: 500px;
+  flex-direction: column;
+}
+.content1 p{
+  font-size: 4vw;
+  margin-top: 1vw;
+}
+.page2{
+  height: 100%;
+  width: 100%;
+  background-color: aliceblue;
+}
+.content2{
+  height: 500px;
+  flex-direction: column;
+}
+.content2 p{
+  font-size: 4vw;
+  margin-top: 1vw;
+}
+.content3{
+  height: 500px;
+  flex-direction: column;
+}
+.content3 p{
+  font-size: 4vw;
+  margin-top: 1vw;
+}
+
+.page3{
+  height: 100%;
+  width: 100%;
+  background-color: aliceblue;
+}
+.page3 h1{
+  font-size: 8vw;
+  margin-top: 8vw;
+}
+.content4{
+  flex-direction: column;
+}
+.content4 .elem1{
+  height: 300px;
+  width: 400px;
+  text-align: center;
+}
+.content4 .elem2{
+  height: 400px;
+  width: 300px;
+  margin-left: 4vw;
+}
+
+.content4 .elem3{
+  height: 300px;
+  width: 400px;
+  /* background-color: red; */
+}
+
+.content4 .elem4{
+  height: 300px;
+   width: 180px;
+  /* background-color: red; */
+}
+.content4  h2{
+  font-size: 5vw;
+  padding: 3vw 1vw;
+    
+}
+.content4 p{
+  font-size: 3vw;
+  padding: 1vw 1vw;
+}
+.content4 img{
+  height: 60px;
+  width: 60px;
+  margin-top: 2vw;
+}
+.content4  span{
+  font-size: 6vw;
+  color: orange;
+  font-weight: 900;
+  margin-left: 22vw;
+}
+.content4 h4 a{
+  margin-left:22vw;
+  text-decoration: none;
+  color: black;
+  font-size: 4vw;
+  text-align: center;
+
+}
+
+.content4 h3 a{
+  margin-left:22vw;
+  text-decoration: none;
+  color: black;
+  font-size: 4vw;
+
+}
+.content4 input{
+  height: 40px;
+  width: 200px;
+  text-align: center;
+  margin-top: 3vw;
+  border: 1px solid rgba(0, 0, 0, 0.13);
+}
+
+
+}

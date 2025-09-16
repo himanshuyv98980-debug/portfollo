@@ -1,0 +1,588 @@
+@font-face {
+    font-family: himanshu;
+    src: url(SuisseIntl-Regular.ttf);
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: himanshu;
+    /* color: white; */
+    /* overflow: hidden; */
+    
+}
+body, html{
+    height: 100%;
+    width: 100%;
+}
+.page1{
+    height: 300vh;
+    width: 100%;
+    background-color: #FFFFFF;
+}
+.nav{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 1vw 2vw;
+    background-color: #344C36;
+    margin-left: 8vw;
+    margin-top: 3vw;
+    border-radius: 60px;
+}
+.nav a{
+    color: white;
+    margin-right: 2vw;
+    text-decoration: none;
+    
+}
+.nav h1{
+    color: white;
+}
+.content{
+    text-align: center;
+    margin-top: 4vw;
+}
+.content h1{
+    font-size: 3vw;
+    margin-bottom: 1vw;
+}
+
+.page1 .car1{
+    height: 80px;
+    width: 99.9%;
+    background-color: #344C36;
+    transform:rotate(1deg);
+    /* position: relative; */
+    margin-top: 8vw;
+}
+
+.page1 .car2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+    width: 99.9%;
+    background-color:orange;
+    /* position: absolute; */
+    padding: 0 3vw;
+    transform: rotate(1deg);
+}
+.car2 h1{
+    font-size: 2vw;
+}
+.car2 i{
+    font-size: 2vw;
+    
+}
+.content1{
+    text-align: center;
+}
+.content1 p{
+    font-size: 1.8vw;
+    margin-top: 8vw;
+    font-weight: 300;
+}
+.content1 span{
+    color: orange;
+    font-weight: 100;
+}
+.content1 h1{
+    font-weight: 900;
+}
+.content2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5vw 5vw;
+}
+.content2 .elem1{
+    height:200vh;
+    width: 800px;
+    /* background-color: red; */
+}
+.content2 .elem1 img{
+    width: 800px;
+    height: 400px;
+    margin-top: 3vw;
+}
+
+.for{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+.for .elem{
+    height: 45px;
+    width: 120px;
+    gap: 4vw;
+    background-color: orange;
+    border-radius: 20px;
+    margin-left: 1vw;
+}
+.for .elem h3{
+    text-align: center;
+    padding: 1vw 0;
+}
+
+.content2 .elem2{
+    height: 200vh;
+    width: 400px;
+    /* background-color: red; */
+}
+.content2 .elem2 h2{
+    margin-left: 1.5vw;
+    border-left: 4px solid orange;
+    margin-top: 3vw;
+}
+.content2 .elem1 h1 {
+    font-size: 1.8vw;
+    margin-left: 1.4vw;
+    margin-top: 1vw;
+
+}
+.content2 .elem1 a{
+    text-decoration: none;
+    color: black;
+}
+.content2 .elem1 p{
+    margin-left: 1vw;
+}
+.content2 .elem2 p{
+    margin-top: 1vw;
+    margin-left: 2.3vw;
+}
+.content2 .elem2 input{
+    height: 40px;
+    border: 1px solid rgba(0, 0, 0, 0.164);
+    margin-top: 1vw;
+    margin-left: 2vw;
+}
+.bike .elem  img{
+    height: 60px;
+    width: 60px;
+    /* margin-top: 2vw; */
+    margin-left: 2vw;
+}
+.bike{
+    display: flex;
+    flex-direction: column;  
+    align-items: center;
+    justify-content: space-between;
+    gap: 1vw;
+    padding: 1vw vw;
+}
+.bike .elem{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    height: 80px;
+    width: 400px;
+    /* background-color: red; */
+    gap: 2vw;
+}
+.bike .elem h4{
+    width:300px;
+    font-size: 1vw;
+}
+.box{
+    height: 400px;
+    width: 300px;
+    background-color:#344C36;
+    margin-top: 2vw;
+    margin-left: 1vw;
+    border-radius: 20px;
+}
+.box .elem{
+    flex-direction: column;
+    justify-content: space-between;
+}
+.box .elem img{
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    text-align: center;
+    margin-left: 4vw;
+}
+.box h4{
+    font-size: 2vw;
+    margin-left: 2vw;
+    color: white;
+}
+.box span{
+    color: orange;
+}
+.box p{
+    font-size: 1.3vw;
+    padding: 1vw 5vw;
+    color: white;
+}
+.one{
+    height: 100px;
+    width: 300px;
+    background-color: orange;
+    border-radius: 30px;
+    position: relative;
+    margin-top: 2vw;
+}
+.box h3{
+    height: 30px;
+    width: 150px;
+    background-color: orange;
+    border-radius: 15px;
+    margin-left: 2vw;
+    text-align: center;
+    margin-left: 3vw;
+    margin-top: 1vw;
+}
+.page2{
+    height: 300vh;
+    width: 100%;
+}
+.content3{
+    padding: 0 5vw;
+}
+
+.content3 .elem1{
+    height:270vh;
+    width: 800px;
+    /* background-color: red; */
+
+}
+
+.content3 .elem1 img{
+    width: 800px;
+    height: 400px;
+    margin-top: 2vw;
+}
+
+.content3 .elem1 h1 {
+    font-size: 1.8vw;
+    margin-left: 1.4vw;
+    margin-top: 1vw;
+
+}
+.content3 .elem1 a{
+    text-decoration: none;
+    color: black;
+}
+
+.content3 .elem1 p{
+    margin-left: 1vw;
+}
+
+.content3 .car2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+    width: 99.9%;
+    background-color:orange;
+    /* position: absolute; */
+    padding: 0 3vw;
+    /* transform: rotate(1deg); */
+}
+.content3 h1{
+    font-size: 2vw;
+}
+
+.page3{
+    height: 100vh;
+    width: 100%;
+}
+.page3 h1{
+    margin-left: 8vw;
+    font-size: 2.6vw;
+    margin-top: 8vw;
+}
+.page3 h1 span{
+    color: orange;
+    font-weight:200;
+}
+.content4{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5vw 8vw;
+}
+.content4 .elem1{
+    height: 400px;
+    width: 300px;
+    /* background-color: red; */
+}
+
+.content4 .elem2{
+    height: 400px;
+    width: 300px;
+    /* background-color: red; */
+    margin-left: 4vw;
+}
+
+.content4 .elem3{
+    height: 400px;
+    width: 400px;
+    /* background-color: red; */
+}
+
+.content4 .elem4{
+    height: 400px;
+    width: 180px;
+    /* background-color: red; */
+}
+.content4  h2{
+    font-size: 1.5vw;
+    padding: 3vw 1vw;
+    
+}
+.content4 p{
+    font-size: 1vw;
+    padding: 1vw 1vw;
+}
+.content4 img{
+    height: 60px;
+    width: 60px;
+    margin-top: 2vw;
+}
+.content4  span{
+    font-size: 1.6vw;
+    color: orange;
+    font-weight: 900;
+}
+.content4 h4 a{
+    margin-left:3vw;
+    text-decoration: none;
+    color: black;
+    font-size: 1vw;
+
+}
+
+.content4 h3 a{
+    margin-left:vw;
+    text-decoration: none;
+    color: black;
+    font-size: 1vw;
+
+}
+.content4 input{
+    height: 40px;
+    width: 200px;
+    text-align: center;
+    margin-top: 3vw;
+    border: 1px solid rgba(0, 0, 0, 0.13);
+}
+@media (max-width:600px) {
+       
+.page1{
+    height: 360vh;
+    width: 100%;
+    background-color: aliceblue;
+}
+.nav{
+    width: 400px;
+    border-radius: 60px;
+}
+.nav a{
+    display: none;
+    
+}
+.nav h1{
+    color: white;
+    width: 400px;
+    font-size: 15vw;
+}
+.content1 p{
+    font-size: 4vw;
+
+}
+.content2{
+    flex-direction: column;
+}
+.content2 .elem1 img{
+    width: 400px;
+    margin-left: 45vw;
+    
+}
+ .content2 .for{
+    margin-left: 42vw;
+}
+.content2 .elem1 {
+    height: 165vh;
+}
+.content2 .elem1 a h1{
+    width: 400px;
+    font-size: 8vw;
+    margin-left: 45vw;
+
+}
+.content2 .elem1 p{
+    width: 400px;
+    font-size: 5vw;
+    margin-left: 45vw;
+    margin-top: 2vw;
+    
+}
+.content2 .elem1 h3{
+    margin-top: 2vw;
+    font-size: 3.5vw;
+}
+.content2 .elem2 {
+    height: 50vh;
+    /* position: relative; */
+}
+.content2 .elem2 p{
+    font-size: 4vw;
+    margin-top: 1vw;
+}
+.content2 .elem2 h4{
+    font-size: 4vw;
+    margin-left: 2vw;
+}
+.box{
+    margin-top: 28vw;
+}
+.box .elem h4{
+    margin-left: 3vw;
+    font-size: 8vw;
+}
+
+.box .elem h3{
+    margin-top: 4vw;
+}
+.box .one{
+    height: 80px;
+    width: 300px;
+    margin-top: 8vw;
+
+}
+.box .one img{
+    height: 150px;
+    margin-left: 10vw;
+}
+.page2{
+    height: 400vh;
+    width: 100%;
+
+}
+.content3{
+    flex-direction: column;
+    position: relative;
+}
+
+.content3 .elem1 img{
+    width: 400px;
+    
+}
+.for .elem h3{
+    text-align: center;
+    font-size: 4vw;
+}
+.content3 .elem1 {
+    height: 230vh;
+}
+.content3 .elem1 a h1{
+    width: 400px;
+    font-size: 7vw;
+
+}
+.content3 .elem1 p{
+    width: 400px;
+    font-size: 5vw;
+    margin-top: 2vw;
+    
+}
+.content3 .for .elem h3 {
+    width: 120px;
+    margin-top: 2vw;
+    font-size: 3.5vw;
+    text-align: center;
+}
+.car2 h1{
+    font-size: 3.6vw;
+    margin-left: 2vw;
+}
+.car2 i{
+    
+    font-size: 3.4vw;
+    
+}
+
+.page3{
+    height: 100%;
+    width: 100%;
+}
+.page3 h1{
+    font-size: 8vw;
+    margin-top: 8vw;
+}
+.content4{
+    flex-direction: column;
+}
+.content4 .elem1{
+    height: 300px;
+    width: 400px;
+    text-align: center;
+}
+.content4 .elem2{
+    height: 400px;
+    width: 300px;
+    margin-left: 4vw;
+}
+
+.content4 .elem3{
+    height: 300px;
+    width: 400px;
+    /* background-color: red; */
+}
+
+.content4 .elem4{
+    height: 300px;
+    width: 180px;
+    /* background-color: red; */
+}
+.content4  h2{
+    font-size: 5vw;
+    padding: 3vw 1vw;
+    
+}
+.content4 p{
+    font-size: 3vw;
+    padding: 1vw 1vw;
+}
+.content4 img{
+    height: 60px;
+    width: 60px;
+    margin-top: 2vw;
+}
+.content4  span{
+    font-size: 6vw;
+    color: orange;
+    font-weight: 900;
+    margin-left: 22vw;
+}
+.content4 h4 a{
+    margin-left:22vw;
+    text-decoration: none;
+    color: black;
+    font-size: 4vw;
+    text-align: center;
+
+}
+
+.content4 h3 a{
+    margin-left:22vw;
+    text-decoration: none;
+    color: black;
+    font-size: 4vw;
+
+}
+.content4 input{
+    height: 40px;
+    width: 200px;
+    text-align: center;
+    margin-top: 3vw;
+    border: 1px solid rgba(0, 0, 0, 0.13);
+}
+    
+}
